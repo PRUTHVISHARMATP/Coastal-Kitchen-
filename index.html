@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Coastal Kitchen</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Segoe UI;
+background:#f6efe4;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#0d6b7a;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+padding:0;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#0d6b7a;
+}
+
+/* PHONE ICON */
+
+.phone{
+font-size:22px;
+text-decoration:none;
+color:#0d6b7a;
+transition:0.3s;
+}
+
+.phone:hover{
+color:#094e58;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+background:url("ChatGPT Image Mar 13, 2026, 09_10_46 PM.png") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding-left:80px;
+}
+
+.hero h1{
+font-size:48px;
+color:white;
+text-shadow:2px 4px 10px rgba(0,0,0,0.6);
+}
+
+.hero-btn{
+margin-top:20px;
+display:inline-block;
+padding:12px 28px;
+background:#0d6b7a;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-weight:500;
+}
+
+.hero-btn:hover{
+background:#094e58;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+text-align:center;
+margin:70px 0 30px;
+font-size:32px;
+color:#0d6b7a;
+}
+
+/* MENU */
+
+.menu{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:0 40px;
+}
+
+.menu-card{
+width:280px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+text-align:center;
+transition:0.3s;
+}
+
+.menu-card:hover{
+transform:translateY(-5px);
+}
+
+.menu-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.menu-card h3{
+padding:15px;
+}
+
+/* HOURS */
+
+.hours{
+text-align:center;
+margin:70px 0;
+}
+
+.hours p{
+font-size:18px;
+}
+
+/* ADDRESS */
+
+.address{
+text-align:center;
+padding:40px;
+}
+
+.address p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* MAP ICON */
+
+.map-link{
+display:inline-block;
+margin-top:15px;
+font-size:24px;
+text-decoration:none;
+color:#0d6b7a;
+transition:0.3s;
+}
+
+.map-link:hover{
+color:#094e58;
+}
+
+/* FOOTER */
+
+footer{
+background:#0d6b7a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+.hero{
+padding:30px;
+height:400px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.menu{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Coastal Kitchen</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#hours">Hours</a></li>
+<li><a href="#address">Address</a></li>
+</ul>
+
+<!-- PHONE ICON -->
+<a href="tel:+919876543210" class="phone">📞</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div>
+<h1>Coastal flavours, all day long</h1>
+<a href="#menu" class="hero-btn">View Menu</a>
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<h2 class="section-title" id="menu">Our Delicious Menu</h2>
+
+<section class="menu">
+
+<div class="menu-card">
+<img src="Neer Dosa.png">
+<h3>Neer Dosa</h3>
+</div>
+
+<div class="menu-card">
+<img src="Kori Rotti.png">
+<h3>Kori Rotti</h3>
+</div>
+
+<div class="menu-card">
+<img src="Sannas.png">
+<h3>Sannas</h3>
+</div>
+
+<div class="menu-card">
+<img src="Butter Chicken.png">
+<h3>Butter Chicken</h3>
+</div>
+
+<div class="menu-card">
+<img src="Chicken Hyderabadi.png">
+<h3>Chicken Hyderabadi</h3>
+</div>
+
+<div class="menu-card">
+<img src="Chicken Kolhapuri.png">
+<h3>Chicken Kolhapuri</h3>
+</div>
+
+<div class="menu-card">
+<img src="Pudina Chicken.png">
+<h3>Pudina Chicken</h3>
+</div>
+
+<div class="menu-card">
+<img src="Mutton Masala.png">
+<h3>Mutton Masala</h3>
+</div>
+
+<div class="menu-card">
+<img src="Mutton Hyderabadi.png">
+<h3>Mutton Hyderabadi</h3>
+</div>
+
+<div class="menu-card">
+<img src="Mutton Kolhapuri.png">
+<h3>Mutton Kolhapuri</h3>
+</div>
+
+</section>
+
+<!-- HOURS -->
+
+<section class="hours" id="hours">
+
+<h2 class="section-title">Opening Hours</h2>
+
+<p>Monday – Saturday : 11:00 AM – 10:00 PM</p>
+<p>Sunday : 12:00 PM – 9:00 PM</p>
+
+</section>
+
+<!-- ADDRESS -->
+
+<section class="address" id="address">
+
+<h2 class="section-title">Visit Us</h2>
+
+<p>
+Rr Krupa Complex, Bagalur Main Rd, Niranthara Layout, Sathnur Village, Sathanur, Karnataka 560064
+</p>
+
+<!-- MAP ICON (ADD YOUR GOOGLE MAP LINK HERE) -->
+<a href="https://www.google.com/maps/dir/Coastal+Kitchen,+Rr+Krupa+Complex,+Bagalur+Main+Rd,+Niranthara+Layout,+Sathnur+Village,+Sathanur,+Karnataka+560064//@12.9531904,77.594624,10z/data=!3m1!4b1!4m8!4m7!1m5!1m1!1s0x3bae1900400dd80d:0xd9f5a4d1da8ea9e1!2m2!1d77.6301396!2d13.122467!1m0!17m2!4m1!1e3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDMxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">📍 Open in Maps</a>
+
+</section>
+
+<footer>
+
+© 2026 Coastal Kitchen
+
+</footer>
+
+<script>
+window.onload = function () {
+document.getElementById("home").scrollIntoView();
+};
+</script>
+
+</body>
+</html>
